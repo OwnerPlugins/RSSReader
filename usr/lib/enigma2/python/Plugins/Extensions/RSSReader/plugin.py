@@ -949,7 +949,10 @@ class RSS:
         for node in root.getElementsByTagNameNS(self.ATOM, 'entry'):
             content = self.atom_child_text(node, 'content', 'summary')
             # a capo dove l'HTML va a capo, prima che decodeHtml tolga i tag
-            content = re.sub(r'(?i)<br\s*/?>|</(p|div|blockquote|li)>', '\n', content)
+            content = re.sub(
+                r'(?i)<br\s*/?>|</(p|div|blockquote|li)>',
+                '\n',
+                content)
             nodex = {}
             nodex['channel'] = channelname
             nodex['type'] = 'feed'
