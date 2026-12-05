@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='1.14'
-changelog='Fix screen wqhd'
+version='1.15'
+changelog='Fix rss corvoboys'
 
 TMPPATH=/tmp/RSSReader-install
 FILEPATH=/tmp/RSSReader-main.tar.gz

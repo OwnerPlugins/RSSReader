@@ -910,6 +910,57 @@ class RSS:
         'http://purl.org/rss/1.0/',
         'http://my.netscape.com/rdf/simple/0.9/')
     DUBLIN_CORE = ('http://purl.org/dc/elements/1.1/',)
+    ATOM = 'http://www.w3.org/2005/Atom'
+
+    def atom_child_text(self, node, *tagNames):
+        """Testo del primo figlio DIRETTO Atom con uno dei nomi dati."""
+        for tagName in tagNames:
+            for child in node.childNodes:
+                if (child.nodeType == child.ELEMENT_NODE and
+                        child.namespaceURI == self.ATOM and
+                        child.localName == tagName):
+                    text = "".join(
+                        [c.data for c in child.childNodes
+                         if c.nodeType in (c.TEXT_NODE, c.CDATA_SECTION_NODE)])
+                    if text.strip():
+                        return text
+        return ''
+
+    def atom_link(self, node):
+        """href del <link> rel="alternate" (o senza rel) di un nodo Atom."""
+        fallback = ''
+        for child in node.childNodes:
+            if (child.nodeType == child.ELEMENT_NODE and
+                    child.namespaceURI == self.ATOM and
+                    child.localName == 'link'):
+                rel = child.getAttribute('rel') or 'alternate'
+                href = child.getAttribute('href')
+                if rel == 'alternate' and href:
+                    return href
+                fallback = fallback or href
+        return fallback
+
+    def getAtomList(self, root, url):
+        """Legge un feed Atom (es. phpBB app.php/feed)."""
+        channelname = self.atom_child_text(root, 'title')
+        if not channelname.strip():
+            channelname = url.split('//')[-1].split('/')[0]
+        data = []
+        for node in root.getElementsByTagNameNS(self.ATOM, 'entry'):
+            content = self.atom_child_text(node, 'content', 'summary')
+            # a capo dove l'HTML va a capo, prima che decodeHtml tolga i tag
+            content = re.sub(r'(?i)<br\s*/?>|</(p|div|blockquote|li)>', '\n', content)
+            nodex = {}
+            nodex['channel'] = channelname
+            nodex['type'] = 'feed'
+            nodex['link'] = self.atom_link(node)
+            nodex['title'] = self.decodeHtml(
+                self.atom_child_text(node, 'title') or '<no title>')
+            nodex['date'] = self.atom_child_text(node, 'published', 'updated')
+            nodex['desc'] = self.decodeHtml(content)
+            nodex['content'] = self.decodeHtml(content)
+            data.append(nodex)
+        return data
 
     def getElementsByTagName(
             self,
@@ -942,6 +993,9 @@ class RSS:
             'referer': 'https://www.google.com/'}
         req = Request(url, headers=header)
         rssDocument = parse(urlopen(req))
+        root = rssDocument.documentElement
+        if root is not None and root.namespaceURI == self.ATOM and root.localName == 'feed':
+            return self.getAtomList(root, url)
         channelname = self.get_txt(rssDocument, 'title', 'no channelname')
         data = []
         for node in self.getElementsByTagName(rssDocument, 'item'):
