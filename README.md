@@ -1,6 +1,6 @@
 <h1 align="center">📰 RSS Reader</h1>
 
-[![Version](https://img.shields.io/badge/Version-1.15-blue.svg)](https://github.com/Belfagor2005/RSSReader)
+[![Version](https://img.shields.io/badge/Version-1.15-blue.svg)](https://github.com/OwnerPlugins/RSSReader)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Python](https://img.shields.io/badge/Python-3.x-yellow.svg)](https://python.org)
 
@@ -22,17 +22,17 @@ Updated by **Lululla (2024-05-21)**
 ## 📺 Screenshots
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Belfagor2005/RSSReader/main/screen/screen-1.jpg" height="220">
-  <img src="https://raw.githubusercontent.com/Belfagor2005/RSSReader/main/screen/screen-2.jpg" height="220">
+  <img src="https://raw.githubusercontent.com/OwnerPlugins/RSSReader/main/screen/screen-1.jpg" height="220">
+  <img src="https://raw.githubusercontent.com/OwnerPlugins/RSSReader/main/screen/screen-2.jpg" height="220">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Belfagor2005/RSSReader/main/screen/screen-3.jpg" height="220">
-  <img src="https://raw.githubusercontent.com/Belfagor2005/RSSReader/main/screen/screen-4.jpg" height="220">
+  <img src="https://raw.githubusercontent.com/OwnerPlugins/RSSReader/main/screen/screen-3.jpg" height="220">
+  <img src="https://raw.githubusercontent.com/OwnerPlugins/RSSReader/main/screen/screen-4.jpg" height="220">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Belfagor2005/RSSReader/main/screen/screen-5.jpg" height="220">
+  <img src="https://raw.githubusercontent.com/OwnerPlugins/RSSReader/main/screen/screen-5.jpg" height="220">
 </p>
 
 <p align="center">
@@ -40,12 +40,11 @@ Updated by **Lululla (2024-05-21)**
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Belfagor2005/RSSReader/main/screen/screen10.jpg" height="220">
-  <img src="https://raw.githubusercontent.com/Belfagor2005/RSSReader/main/screen/screen11.jpg" height="220">
-  <img src="https://raw.githubusercontent.com/Belfagor2005/RSSReader/main/screen/screen12.jpg" height="220">
+  <img src="https://raw.githubusercontent.com/OwnerPlugins/RSSReader/main/screen/screen10.jpg" height="220">
+  <img src="https://raw.githubusercontent.com/OwnerPlugins/RSSReader/main/screen/screen11.jpg" height="220">
+  <img src="https://raw.githubusercontent.com/OwnerPlugins/RSSReader/main/screen/screen12.jpg" height="220">
 </p>
 
 ---
 
 **Enigma2 project**
-
