@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='1.16'
-changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
+version='1.17'
+changelog='- Popup when a new version is available\n- Update repaired\n- Removed duplicate pictures'
 
 TMPPATH=/tmp/RSSReader-install
 FILEPATH=/tmp/RSSReader-main.tar.gz
