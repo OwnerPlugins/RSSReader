@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='1.15'
-changelog='Fix rss corvoboys'
+version='1.16'
+changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
 
 TMPPATH=/tmp/RSSReader-install
 FILEPATH=/tmp/RSSReader-main.tar.gz

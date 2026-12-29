@@ -92,7 +92,7 @@ class RSSFeedScreenList(Screen):
         skin = """<screen position="center,center" size="2560,1440" title="RSS Reader">
                     <widget name="info" position="1290,50" zPosition="4" size="1160,53" font="Regular;47" transparent="1" valign="center" />
                     <ePixmap position="250,123" size="667,11" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RSSReader/images/slider_fhd.png" scale="1" alphatest="blend" />
-                    <ePixmap position="0,0" size="2560,1440" zPosition="-1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RSSReader/images/RSS_FEED+1.png" scale="1" transparent="1" alphatest="blend" />
+                    <ePixmap position="0,0" size="2560,1440" zPosition="-1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RSSReader/images/RSS_FEED+1_2560x1440_opaque.jpg" scale="1" transparent="1" alphatest="off" />
                     <widget name="mylist" itemHeight="73" position="1293,160" size="1240,1107" scrollbarMode="showOnDemand" zPosition="2" transparent="1" />
                     <eLabel backgroundColor="yellow" position="2047,1420" size="400,8" zPosition="10" />
                     <widget source="key_yellow" render="Label" position="2047,1360" size="400,60" zPosition="11" font="Regular; 40" valign="center" halign="center" backgroundColor="background" transparent="1" foregroundColor="white" />
@@ -108,7 +108,7 @@ class RSSFeedScreenList(Screen):
         skin = """<screen position="center,center" size="1920,1080" title="RSS Reader">
                     <widget name="info" position="970,45" zPosition="4" size="870,40" font="Regular;35" transparent="1" valign="center" />
                     <ePixmap position="188,92" size="500,8" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RSSReader/images/slider_fhd.png" scale="1" alphatest="blend" />
-                    <ePixmap position="0,0" size="1920,1080" zPosition="-1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RSSReader/images/RSS_FEED+1.png" scale="1" transparent="1" alphatest="blend" />
+                    <ePixmap position="0,0" size="1920,1080" zPosition="-1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RSSReader/images/RSS_FEED+1_opaque.jpg" scale="1" transparent="1" alphatest="off" />
                     <widget name="mylist" itemHeight="55" position="970,120" size="870,875" scrollbarMode="showOnDemand" zPosition="2" transparent="1" />
                     <eLabel backgroundColor="yellow" position="1542,1064" size="300,6" zPosition="10" />
                     <widget source="key_yellow" render="Label" position="1542,1016" size="300,45" zPosition="11" font="Regular; 30" valign="center" halign="center" backgroundColor="background" transparent="1" foregroundColor="white" />
@@ -528,7 +528,7 @@ class RSSFeedScreenContent(Screen):
         skin = """<screen position="center,center" size="2560,1440" title="RSS Reader">
                     <widget name="info" position="1290,50" zPosition="4" size="1160,53" font="Regular;47" transparent="1" valign="center" />
                     <ePixmap position="250,123" size="667,11" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RSSReader/images/slider_fhd.png" scale="1" alphatest="blend" />
-                    <ePixmap position="0,0" size="2560,1440" zPosition="-1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RSSReader/images/RSS_FEED+1.png" scale="1" transparent="1" alphatest="blend" />
+                    <ePixmap position="0,0" size="2560,1440" zPosition="-1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RSSReader/images/RSS_FEED+1_2560x1440_opaque.jpg" scale="1" transparent="1" alphatest="off" />
                     <widget name="mylist" itemHeight="73" position="1293,160" size="1240,1107" scrollbarMode="showOnDemand" zPosition="2" transparent="1" />
                     <widget name="opisi" font="Regular; 45" position="81,989" size="1031,375" zPosition="2" transparent="1" />
                     <widget font="Regular; 53" halign="center" position="92,40" render="Label" size="999,93" source="global.CurrentTime" transparent="1">
@@ -543,7 +543,7 @@ class RSSFeedScreenContent(Screen):
         skin = """<screen position="center,center" size="1920,1080" title="RSS Reader">
                     <widget name="info" position="970,45" zPosition="4" size="870,40" font="Regular;35" transparent="1" valign="center" />
                     <ePixmap position="188,92" size="500,8" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RSSReader/images/slider_fhd.png" scale="1" alphatest="blend" />
-                    <ePixmap position="0,0" size="1920,1080" zPosition="-1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RSSReader/images/RSS_FEED+1.png" scale="1" transparent="1" alphatest="blend" />
+                    <ePixmap position="0,0" size="1920,1080" zPosition="-1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/RSSReader/images/RSS_FEED+1_opaque.jpg" scale="1" transparent="1" alphatest="off" />
                     <widget name="mylist" itemHeight="55" position="970,120" size="870,875" scrollbarMode="showOnDemand" zPosition="2" transparent="1" />
                     <widget name="opisi" font="Regular; 34" position="61,742" size="773,281" zPosition="2" transparent="1" />
                     <widget font="Regular; 40" halign="center" position="69,30" render="Label" size="749,70" source="global.CurrentTime" transparent="1">
