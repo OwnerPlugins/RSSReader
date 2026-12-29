@@ -20,7 +20,7 @@ msgid "Congrats! You already have the latest version..."
 msgstr "Gutlaýarys! Sizde iň soňky wersiýa bar ..."
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "Indi täzelenme (% s) gurmak isleýärsiňizmi?"
+msgstr "Indi täzelenme (%s) gurmak isleýärsiňizmi?"
 
 msgid "Update"
 msgstr "Täzelen"
