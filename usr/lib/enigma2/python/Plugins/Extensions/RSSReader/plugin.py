@@ -676,7 +676,7 @@ class RSSFeedScreenContent(Screen):
             self['mylist'].show()
             # Set initial selection to first item
             self.current_index = 0
-            self['mylist'].setCurrentIndex(0)
+            self['mylist'].moveToIndex(0)
             self.updateDescription()
 
             # Connect selection changed callback
