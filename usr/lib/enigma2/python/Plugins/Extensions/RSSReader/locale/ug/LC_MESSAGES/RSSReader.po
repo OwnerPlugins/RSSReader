@@ -20,7 +20,7 @@ msgid "Congrats! You already have the latest version..."
 msgstr "مۇبارەك بولسۇن! You already have the latest version..."
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "ھازىر يېڭىلاش (% s) نى قاچىلىماقچىمۇ؟"
+msgstr "ھازىر يېڭىلاش (%s) نى قاچىلىماقچىمۇ؟"
 
 msgid "Update"
 msgstr "يېڭىلاش"
