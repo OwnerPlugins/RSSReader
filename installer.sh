@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='1.17'
-changelog='- Popup when a new version is available\n- Update repaired\n- Removed duplicate pictures'
+version='1.18'
+changelog='- Fixed crash on OpenPLi when a feed is opened'
 
 TMPPATH=/tmp/RSSReader-install
 FILEPATH=/tmp/RSSReader-main.tar.gz
